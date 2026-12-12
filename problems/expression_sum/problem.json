@@ -1,0 +1,11 @@
+{
+  "title": "Expression Sum (String Calculator)",
+  "difficulty": "Medium-Hard",
+  "minutes": 45,
+  "topics": ["strings", "parsing", "stack", "operator precedence"],
+  "parts": {
+    "1": "Addition and subtraction",
+    "2": "Parentheses and unary minus",
+    "3": "Multiplication and division"
+  }
+}

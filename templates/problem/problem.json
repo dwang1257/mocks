@@ -1,0 +1,9 @@
+{
+  "title": "{{TITLE}}",
+  "difficulty": "{{DIFFICULTY}}",
+  "minutes": {{MINUTES}},
+  "topics": [],
+  "parts": {
+    "1": "Describe part 1"
+  }
+}
